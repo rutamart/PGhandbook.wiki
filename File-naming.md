@@ -4,7 +4,7 @@ So if one would make interior image it should be named like this:
 
 
 I_camera_version_initials 
-Example: v.0.1_I_C01a_MS
+Example: v0.1_I_C01a_MS
 
 ## For lighting we use:
 * a - first lighting option, 
@@ -25,14 +25,14 @@ Example: v.0.1_I_C01a_MS
 * Aerial - A
 * Video - V
 * Spin - S
-* Plans - usenaming according to apartment naming in the drawings.
-* Aerial with photo A_Drone photo number. Example: A_DJI1345_v.1.1MS
+* Plans - use naming according to apartment naming in the drawings.
+* Aerial with photo A_Drone photo number. Example: v1.1_A_DJI1345_MS
 
 
 # WORKING FILES NAMING
 Max scene and photoshop files needs to include type of project (codes above), version number and initials. Again interior files would look like this: 
 
 I_dateInitials 
-Example: I_v.1.1_MS.max for scene and I_v1.1_MS.psd for photoshop file
+Example: v1.1_I_MS.max for scene and v1.1_I_MS.psd for photoshop file
 
 
