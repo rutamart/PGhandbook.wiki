@@ -12,7 +12,7 @@ Example: v0.1_I_C01a_MS
 * c - third and so on
 
 ## For versions use this system
-* Clay images - v0.1., second round of clay v0.2
+* Clay images - v0.1, second round of clay v0.2
 * WIP images - v1.1, round after comments v1.2 and after second comments v1.3
 * Images after project has ended but some new changes are added - v2.1
 
