@@ -25,11 +25,15 @@ Also use "SELECT SIMILAR" (for texts, measurements, hatches and etc.) command, i
 ![image](https://github.com/rutamart/PGhandbook/assets/69855725/ebbe818d-8b57-4611-ba44-43cb1b0806c8)
 
 ## Step 3 Check for overlapping geometry:
-* This step can be completed in 3DS Max, if you have Sini optimization plugins installed. But in ZWCAD you can review for any overlapping block of drawing iterations, or existing and new situation drawings on each other, not checking this can cause issues during import. ![image](https://github.com/rutamart/PGhandbook/assets/69855725/5c69e053-e59d-405d-ba6a-5292c9df0186)
+* This step can be completed in 3DS Max, if you have Sini optimization plugins installed. But in ZWCAD you can review for any overlapping block of drawing iterations, or existing and new situation drawings on each other, not checking this can cause issues during import. 
+
+![image](https://github.com/rutamart/PGhandbook/assets/69855725/5b35ba89-dcc9-4392-a278-0ce3f9fdc7e7)
+ 
 
 * Organize Layers and prepare for importing: Best is to hide unneeded layers (or remove unneeded items), and after all steps in the end copy and SAVE AS (only cleaned drawing) to the new clean file, because AutoCAD and 3ds Max use different coordinate systems by default. 
 
-![image](https://github.com/rutamart/PGhandbook/assets/69855725/d880a357-d98d-4143-8ee8-01a901a100fa) 
+![Picture2](https://github.com/rutamart/PGhandbook/assets/69855725/088f9450-272d-45d5-87b8-c7a4301a0004)
+
 
 
 * You need to ensure that the coordinate systems align correctly during the import process to avoid issues with orientation, shaped/curved lines quality and placement of objects.
@@ -43,8 +47,7 @@ Also use "SELECT SIMILAR" (for texts, measurements, hatches and etc.) command, i
 * Unit Conversion: AutoCAD and 3ds Max use different default units. AutoCAD typically uses units like inches, feet, or milimeters, while 3ds Max uses generic units, which can represent any physical unit. It's essential to set the correct units in both programs before importing to ensure accurate scaling.
 * Scaling Factor: Depending on the scale of the AutoCAD drawing and the units used in both AutoCAD and 3ds Max, you may need to apply a scaling factor during the import process. This scaling factor compensates for any differences in units and ensures that the imported geometry appears at the correct size within the 3D scene. You must check units used in drawing to select them in pop-up window you see in 3Ds Max when importing drawing.
 
-![image](https://github.com/rutamart/PGhandbook/assets/69855725/2e8ecf57-5593-4814-87aa-68e7faa452ed)
-
+![Picture1](https://github.com/rutamart/PGhandbook/assets/69855725/4f607c73-e80e-45e8-9d78-07ebc97805dd)
 
 # Final tips
 * Most common mistakes people make when importing are:
