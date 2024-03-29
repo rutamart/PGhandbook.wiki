@@ -4,8 +4,8 @@ When importing AutoCAD drawings into 3ds Max, understanding and managing drawing
 1. **DWG TrueView** (Free can be used localy) – for making first impresion and checks about dwg files we receive
 1. **ZWCAD** (Used in remote PC) – Autocad like app, that lets you draw, change and adapt drawings for you to use in 3DS Max.
 
-# Steps
-## Step1- Review the file
+# Workflow
+## Step 1- Review the file
 Open the DWG file in ZWCAD or any other software to review its contents to plan your workflow. 
 Important thing to check is complexy of dwg file: details, texts, blocks, hatched and markings so you can remove that all unneded stuff from it, for modeling its not needed to have very detailed drawings imported. 
 While these elements may be useful for architectural purposes, they are not always needed for 3D modeling and visualization in 3ds Max.
@@ -14,7 +14,7 @@ For example those are texts (1), measurements, hatches (2 and 3), unneded blocks
 ![image](https://github.com/rutamart/PGhandbook/assets/69855725/00f56700-13bd-421e-af23-cb23b7e2b862)
 
 
-## Step2 - Remove and purge unused elements
+## Step 2 - Remove and purge unused elements
 Use the "PURGE" command in AutoCAD to remove any unused blocks, layers, linetypes, and other elements from the DWG file. This helps reduce file size and ensures that only necessary elements are imported into 3ds Max. 
 
 ![image](https://github.com/rutamart/PGhandbook/assets/69855725/b969d62c-3b47-4394-bd27-d0c44ddc0e0b)
@@ -24,6 +24,25 @@ Also use "SELECT SIMILAR" (for texts, measurements, hatches and etc.) command, i
 
 ![image](https://github.com/rutamart/PGhandbook/assets/69855725/ebbe818d-8b57-4611-ba44-43cb1b0806c8)
 
-## Step3
-## Step4
+## Step 3 Check for overlapping geometry:
+* This step can be completed in 3DS Max, if you have Sini optimization plugins installed. But in ZWCAD you can review for any overlapping block of drawing iterations, or existing and new situation drawings on each other, not checking this can cause issues during import. 
+
+![image](https://github.com/rutamart/PGhandbook/assets/69855725/5c69e053-e59d-405d-ba6a-5292c9df0186)
+
+* Organize Layers and prepare for importing: Best is to hide unneeded layers (or remove unneeded items), and after all steps in the end copy and SAVE AS (only cleaned drawing) to the new clean file, because AutoCAD and 3ds Max use different coordinate systems by default. 
+
+![image](https://github.com/rutamart/PGhandbook/assets/69855725/d880a357-d98d-4143-8ee8-01a901a100fa) 
+
+![image](https://github.com/rutamart/PGhandbook/assets/69855725/a12906d6-0837-4da8-b679-fcb3c529b583)
+
+
+
+* You need to ensure that the coordinate systems align correctly during the import process to avoid issues with orientation, shaped/curved lines quality and placement of objects.
+
+![image](https://github.com/rutamart/PGhandbook/assets/69855725/aa06df48-2fde-4edf-a1e5-b0eaf11721eb)
+
+
+* Also making sure that drawing is close to the center of coordinates (this part is important for optimal modeling process before moving to the next last step).
+
+## Step 4
 # Final tips
