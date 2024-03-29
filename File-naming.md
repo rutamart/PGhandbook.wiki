@@ -1,3 +1,5 @@
+For the ease of navigating our images and working files, we need to use singular system of naming them. Below is the system to be used for all files.
+
 # DELIVERABLES NAMING
 Image / video name needs to include type of project, camera number, version and your initials (first and last name letters).
 So if one would make interior image it should be named like this: 
