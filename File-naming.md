@@ -7,7 +7,6 @@ I_camera_version_initials
 > Example: v0.1_I_C01a_MS
 
 
-
 ## For lighting we use:
 * a - first lighting option, 
 * b - second lighting option,
